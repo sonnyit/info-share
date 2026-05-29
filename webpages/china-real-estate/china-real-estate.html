@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trung Quốc: Từ "Tài chính đất đai" sang "Kỷ nguyên nhà cho thuê"</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap&subset=vietnamese" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f4efe6;
+    --paper-2:#ece4d6;
+    --ink:#1c1814;
+    --ink-soft:#3d362e;
+    --muted:#6b6253;
+    --ox:#7a1f1f;        /* oxblood */
+    --ox-deep:#5a1414;
+    --gold:#a8801f;
+    --gold-soft:#c9a23f;
+    --line:#d6cbb8;
+    --teal:#1f5a52;
+    --maxw:920px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:
+      radial-gradient(circle at 15% -5%, #faf6ee 0%, transparent 45%),
+      radial-gradient(circle at 100% 0%, #efe7d8 0%, transparent 40%),
+      var(--paper);
+    color:var(--ink);
+    font-family:"Be Vietnam Pro",sans-serif;
+    font-weight:400;
+    line-height:1.72;
+    font-size:17px;
+    -webkit-font-smoothing:antialiased;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+    mix-blend-mode:multiply;
+  }
+  .wrap{position:relative;z-index:1;max-width:var(--maxw);margin:0 auto;padding:0 26px}
+
+  /* ---------- HERO ---------- */
+  header.hero{
+    max-width:var(--maxw);margin:0 auto;padding:64px 26px 30px;position:relative;z-index:1;
+  }
+  .kicker{
+    font-family:"Be Vietnam Pro";font-weight:600;font-size:12.5px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--ox);display:flex;align-items:center;gap:14px;
+  }
+  .kicker::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--ox),transparent)}
+  h1.title{
+    font-family:"Playfair Display",serif;font-weight:900;
+    font-size:clamp(34px,6.2vw,62px);line-height:1.04;letter-spacing:-.01em;
+    margin:.42em 0 .2em;color:var(--ink);
+  }
+  h1.title em{font-style:italic;color:var(--ox);font-weight:700}
+  .standfirst{
+    font-family:"Newsreader",serif;font-size:clamp(18px,2.4vw,22px);line-height:1.6;
+    color:var(--ink-soft);max-width:640px;margin:18px 0 0;
+  }
+  .meta{
+    margin-top:26px;padding-top:18px;border-top:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:22px;font-size:13px;color:var(--muted);
+    font-weight:500;letter-spacing:.02em;
+  }
+  .meta b{color:var(--ink);font-weight:600}
+
+  /* ---------- SECTIONS ---------- */
+  section{padding:30px 0}
+  .num-tag{
+    font-family:"Playfair Display",serif;font-style:italic;font-size:15px;color:var(--gold);
+    font-weight:500;letter-spacing:.04em;
+  }
+  h2{
+    font-family:"Playfair Display",serif;font-weight:700;
+    font-size:clamp(26px,4vw,38px);line-height:1.1;letter-spacing:-.01em;
+    margin:.15em 0 .55em;color:var(--ink);
+  }
+  h2 .cn{font-family:"Newsreader",serif;font-style:italic;font-weight:400;color:var(--ox);font-size:.7em}
+  h3{
+    font-family:"Be Vietnam Pro";font-weight:700;font-size:19px;color:var(--ox-deep);
+    margin:34px 0 6px;letter-spacing:.005em;
+  }
+  p{margin:0 0 16px}
+  .lead{font-family:"Newsreader",serif;font-size:20px;line-height:1.65;color:var(--ink-soft)}
+  strong{font-weight:600;color:var(--ink)}
+  .hl{background:linear-gradient(transparent 62%, #e7c98f 62%);padding:0 1px;font-weight:600}
+
+  /* numbered steps */
+  ol.steps{counter-reset:s;list-style:none;padding:0;margin:22px 0}
+  ol.steps li{
+    counter-increment:s;position:relative;padding:14px 0 14px 56px;
+    border-bottom:1px solid var(--line);
+  }
+  ol.steps li:last-child{border-bottom:none}
+  ol.steps li::before{
+    content:counter(s);position:absolute;left:0;top:14px;
+    width:36px;height:36px;border-radius:50%;
+    background:var(--ink);color:var(--paper);
+    font-family:"Playfair Display",serif;font-weight:700;font-size:16px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  section.newmodel ol.steps li::before{background:var(--ox)}
+  ol.steps b{color:var(--ink);font-weight:600}
+
+  /* figure / diagram */
+  figure{margin:34px 0;padding:0}
+  .diagram{
+    background:linear-gradient(160deg,#fbf7ef,#f0e8d9);
+    border:1px solid var(--line);border-radius:14px;padding:26px 20px 18px;
+    box-shadow:0 18px 40px -28px rgba(40,25,10,.5);
+  }
+  .diagram svg{width:100%;height:auto;display:block}
+  figcaption{
+    font-family:"Newsreader",serif;font-style:italic;font-size:14.5px;color:var(--muted);
+    text-align:center;margin-top:14px;
+  }
+
+  /* glossary */
+  .glossary{
+    background:var(--ink);color:#e9e0d1;border-radius:14px;padding:24px 26px;margin:30px 0;
+    position:relative;overflow:hidden;
+  }
+  .glossary::before{
+    content:"";position:absolute;right:-40px;top:-40px;width:160px;height:160px;
+    background:radial-gradient(circle,var(--ox) 0%,transparent 70%);opacity:.5;
+  }
+  .glossary h4{
+    font-family:"Playfair Display",serif;font-weight:700;font-size:18px;color:var(--gold-soft);
+    margin:0 0 14px;display:flex;align-items:center;gap:10px;position:relative;
+  }
+  .glossary h4 svg{width:18px;height:18px}
+  .glossary dl{margin:0;display:grid;gap:13px;position:relative}
+  .glossary dt{font-weight:700;color:#fff;font-size:15px}
+  .glossary dt span{color:var(--gold-soft);font-weight:500;font-size:13px}
+  .glossary dd{margin:3px 0 0;font-size:14.5px;line-height:1.6;color:#d2c8b8;font-weight:300}
+
+  /* callout / example */
+  .callout{
+    border-left:4px solid var(--ox);background:linear-gradient(90deg,#f0e3d3,transparent);
+    padding:18px 22px;margin:26px 0;border-radius:0 12px 12px 0;
+  }
+  .callout .ct{font-family:"Playfair Display",serif;font-style:italic;font-weight:700;color:var(--ox-deep);font-size:18px;margin-bottom:6px}
+
+  /* numeric table */
+  .calc{margin:24px 0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fbf7ef}
+  .calc-row{display:flex;justify-content:space-between;gap:16px;padding:13px 20px;border-bottom:1px solid var(--line);font-size:15.5px}
+  .calc-row:last-child{border-bottom:none}
+  .calc-row.head{background:var(--ink);color:var(--paper);font-weight:600;font-family:"Playfair Display",serif}
+  .calc-row.total{background:#efe0cf;font-weight:700;color:var(--ox-deep)}
+  .calc-row .v{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+  .calc-row .v.red{color:var(--ox)}
+  .calc-row .v.green{color:var(--teal)}
+
+  /* loss distribution cards */
+  .losers{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:24px 0}
+  .lcard{background:#fbf7ef;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .lcard .who{font-weight:700;color:var(--ox-deep);font-size:15px;margin-bottom:4px}
+  .lcard .what{font-size:14px;color:var(--ink-soft);line-height:1.55}
+
+  /* winners-losers two col */
+  .twocol{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:26px 0}
+  .panel{border-radius:14px;padding:22px 24px}
+  .panel.win{background:linear-gradient(160deg,#e8efe6,#dde9dc);border:1px solid #b9cdb5}
+  .panel.lose{background:linear-gradient(160deg,#f3e2db,#eed7ce);border:1px solid #d9b6a8}
+  .panel h4{font-family:"Playfair Display",serif;font-size:20px;margin:0 0 12px}
+  .panel.win h4{color:var(--teal)}
+  .panel.lose h4{color:var(--ox)}
+  .panel ul{margin:0;padding-left:18px}
+  .panel li{margin-bottom:9px;font-size:14.5px;line-height:1.5}
+  .panel li b{font-weight:600}
+
+  .pullquote{
+    font-family:"Playfair Display",serif;font-style:italic;font-weight:500;
+    font-size:clamp(22px,3.4vw,30px);line-height:1.3;color:var(--ox-deep);
+    text-align:center;margin:46px auto;max-width:720px;position:relative;padding:0 30px;
+  }
+  .pullquote::before,.pullquote::after{content:'"';color:var(--gold-soft);font-size:1.4em}
+
+  hr.div{border:none;height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent);margin:14px 0}
+  .section-rule{height:2px;background:var(--ink);width:60px;margin-bottom:8px}
+  section.newmodel .section-rule{background:var(--ox)}
+
+  footer{
+    border-top:1px solid var(--line);margin-top:30px;padding:30px 0 70px;
+    font-size:13px;color:var(--muted);line-height:1.6;
+  }
+  footer b{color:var(--ink-soft)}
+
+  @media(max-width:680px){
+    body{font-size:16px}
+    .twocol{grid-template-columns:1fr}
+    ol.steps li{padding-left:48px}
+    ol.steps li::before{width:32px;height:32px;font-size:14px}
+    .calc-row{flex-direction:column;gap:2px}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="kicker">Báo cáo phân tích · Bất động sản Trung Quốc</div>
+  <h1 class="title">Từ <em>"tài chính đất đai"</em><br>đến kỷ nguyên nhà cho thuê</h1>
+  <p class="standfirst">Trung Quốc đang tháo dỡ cỗ máy tăng trưởng dựa vào bán nhà đã chạy hơn hai thập kỷ, thay bằng một hệ thống nhà ở mới đặt quyền tiếp cận chỗ ở lên trên vai trò đầu cơ tài sản. Đây là cách hai mô hình vận hành — và ai trả giá cho cuộc chuyển đổi.</p>
+  <div class="meta">
+    <span><b>Chủ đề</b> · Tái cấu trúc thị trường địa ốc</span>
+    <span><b>Phạm vi</b> · 2000 – nay</span>
+    <span><b>Quy mô</b> · ~80 triệu căn nhà trợ cấp</span>
+  </div>
+</header>
+
+<div class="wrap">
+
+<!-- ===================== MÔ HÌNH CŨ ===================== -->
+<section class="oldmodel">
+  <div class="section-rule"></div>
+  <span class="num-tag">Phần I</span>
+  <h2>Mô hình cũ: Tài chính đất đai <span class="cn">土地财政</span></h2>
+  <p class="lead">Trong hơn 20 năm, bất động sản không chỉ là nơi ở mà là động cơ trung tâm của nền kinh tế Trung Quốc — vừa là kênh đầu tư của hộ gia đình, vừa là nguồn thu chủ lực của chính quyền địa phương. Cơ chế của nó là một vòng lặp tự khuếch đại.</p>
+
+  <ol class="steps">
+    <li><b>Đấu giá quyền sử dụng đất 70 năm.</b> Chính quyền địa phương bán quyền sử dụng đất cho doanh nghiệp bất động sản. Khoản thu này (tiền sử dụng đất) chiếm 30–50% ngân sách của nhiều địa phương.</li>
+    <li><b>Doanh nghiệp vay ngân hàng với đòn bẩy cực cao.</b> Tỷ lệ nợ trên vốn của các tập đoàn lớn có lúc lên 80–90% để có vốn xây dựng.</li>
+    <li><b>Bán nhà hình thành trong tương lai.</b> Mắt xích then chốt: doanh nghiệp bán căn hộ <span class="hl">trước khi xây xong</span>, thu trước gần như toàn bộ tiền. Người mua đặt cọc 30% và bắt đầu trả góp ngân hàng ngay khi nhà chưa tồn tại.</li>
+    <li><b>Dùng tiền dự án sau nuôi dự án trước.</b> Tiền bán nhà tương lai được dùng để khởi công dự án mới, chứ không phải hoàn thiện dự án cũ — tạo ra đặc tính giống mô hình Ponzi.</li>
+    <li><b>Hộ gia đình dồn tài sản vào nhà.</b> Người dân vay thế chấp để mua; bất động sản chiếm 60–70% tổng tài sản hộ gia đình Trung Quốc.</li>
+    <li><b>Chính quyền dùng tiền đất xây hạ tầng.</b> Metro, đường, trường học, công viên được xây từ nguồn thu bán đất.</li>
+    <li><b>Hạ tầng mới đẩy giá đất lên.</b> Đất quanh hạ tầng mới tăng giá → phiên đấu giá kế tiếp đắt hơn nữa.</li>
+    <li><b>Hiệu ứng tài sản nuôi tiêu dùng.</b> Giá nhà tăng khiến dân cảm thấy giàu hơn → tiêu dùng nhiều → GDP tăng → niềm tin "giá nhà luôn lên" được củng cố, vòng lặp khép kín.</li>
+  </ol>
+
+  <figure>
+    <div class="diagram">
+      <svg viewBox="0 0 760 430" xmlns="http://www.w3.org/2000/svg" font-family="Be Vietnam Pro, sans-serif">
+        <defs>
+          <marker id="arrOld" markerWidth="10" markerHeight="10" refX="7" refY="3.2" orient="auto">
+            <path d="M0,0 L8,3.2 L0,6.4 Z" fill="#7a1f1f"/>
+          </marker>
+        </defs>
+        <!-- center -->
+        <circle cx="380" cy="210" r="74" fill="#7a1f1f"/>
+        <text x="380" y="200" text-anchor="middle" fill="#f4efe6" font-size="15" font-weight="700">VÒNG LẶP</text>
+        <text x="380" y="222" text-anchor="middle" fill="#f4efe6" font-size="15" font-weight="700">TỰ KHUẾCH ĐẠI</text>
+        <text x="380" y="244" text-anchor="middle" fill="#e7c98f" font-size="11" font-style="italic">土地财政</text>
+
+        <!-- nodes positions around circle -->
+        <!-- 1 top -->
+        <g>
+          <rect x="295" y="20" width="170" height="48" rx="9" fill="#fbf7ef" stroke="#7a1f1f" stroke-width="1.5"/>
+          <text x="380" y="40" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c1814">Đấu giá đất đắt</text>
+          <text x="380" y="57" text-anchor="middle" font-size="10.5" fill="#6b6253">thu tiền sử dụng đất</text>
+        </g>
+        <!-- 2 right-top -->
+        <g>
+          <rect x="560" y="95" width="180" height="48" rx="9" fill="#fbf7ef" stroke="#7a1f1f" stroke-width="1.5"/>
+          <text x="650" y="115" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c1814">DN vay + bán nhà</text>
+          <text x="650" y="132" text-anchor="middle" font-size="10.5" fill="#6b6253">hình thành tương lai</text>
+        </g>
+        <!-- 3 right-bottom -->
+        <g>
+          <rect x="560" y="277" width="180" height="48" rx="9" fill="#fbf7ef" stroke="#7a1f1f" stroke-width="1.5"/>
+          <text x="650" y="297" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c1814">Dân mua giá cao</text>
+          <text x="650" y="314" text-anchor="middle" font-size="10.5" fill="#6b6253">tài sản &amp; tiêu dùng tăng</text>
+        </g>
+        <!-- 4 bottom -->
+        <g>
+          <rect x="295" y="352" width="170" height="48" rx="9" fill="#fbf7ef" stroke="#7a1f1f" stroke-width="1.5"/>
+          <text x="380" y="372" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c1814">Địa phương xây</text>
+          <text x="380" y="389" text-anchor="middle" font-size="10.5" fill="#6b6253">hạ tầng từ tiền đất</text>
+        </g>
+        <!-- 5 left -->
+        <g>
+          <rect x="20" y="186" width="180" height="48" rx="9" fill="#fbf7ef" stroke="#7a1f1f" stroke-width="1.5"/>
+          <text x="110" y="206" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c1814">Đất tăng giá</text>
+          <text x="110" y="223" text-anchor="middle" font-size="10.5" fill="#6b6253">phiên sau đắt hơn</text>
+        </g>
+
+        <!-- arrows along the circle -->
+        <path d="M468,52 Q585,55 632,92" fill="none" stroke="#7a1f1f" stroke-width="2" marker-end="url(#arrOld)"/>
+        <path d="M650,145 L650,272" fill="none" stroke="#7a1f1f" stroke-width="2" marker-end="url(#arrOld)"/>
+        <path d="M632,328 Q585,372 468,378" fill="none" stroke="#7a1f1f" stroke-width="2" marker-end="url(#arrOld)"/>
+        <path d="M292,378 Q150,372 130,236" fill="none" stroke="#7a1f1f" stroke-width="2" marker-end="url(#arrOld)"/>
+        <path d="M128,184 Q150,55 292,50" fill="none" stroke="#7a1f1f" stroke-width="2" marker-end="url(#arrOld)"/>
+      </svg>
+    </div>
+    <figcaption>Vòng lặp tự khuếch đại của mô hình tài chính đất đai — mỗi vòng quay đẩy giá đất và giá nhà lên cao hơn.</figcaption>
+  </figure>
+
+  <p>Vòng lặp chạy được nhờ ba điều kiện: đô thị hóa đang thực sự diễn ra, dân số trẻ còn đông, và niềm tin tuyệt đối rằng giá nhà sẽ luôn tăng. Khi <strong>tháng 8/2020</strong> Bắc Kinh ban hành chính sách "Ba lằn ranh đỏ" (三道红线) siết tỷ lệ đòn bẩy của doanh nghiệp địa ốc, mắt xích số 4 đứt gãy — Evergrande vỡ nợ chỉ 14 tháng sau đó.</p>
+
+  <div class="glossary">
+    <h4><svg viewBox="0 0 24 24" fill="none" stroke="#c9a23f" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>Thuật ngữ — Mô hình cũ</h4>
+    <dl>
+      <dt>Tài chính đất đai <span>(土地财政 / Land Finance)</span></dt>
+      <dd>Cơ chế chính quyền địa phương dựa vào bán quyền sử dụng đất làm nguồn thu ngân sách chính, thay vì thuế tài sản thường niên.</dd>
+      <dt>Bán nhà hình thành trong tương lai <span>(预售制 / Pre-sale)</span></dt>
+      <dd>Hệ thống cho phép bán căn hộ trước khi xây xong, giúp doanh nghiệp thu tiền sớm nhưng tạo rủi ro Ponzi.</dd>
+      <dt>Ba lằn ranh đỏ <span>(三道红线 / Three Red Lines)</span></dt>
+      <dd>Bộ giới hạn nợ áp lên doanh nghiệp BĐS từ 8/2020, nhằm kiểm soát đòn bẩy — chính là yếu tố châm ngòi khủng hoảng thanh khoản.</dd>
+    </dl>
+  </div>
+</section>
+
+<div class="pullquote">Nhà là để ở, không phải để đầu cơ</div>
+<p style="text-align:center;color:var(--muted);font-size:14px;margin-top:-30px">— Thông điệp Tập Cận Bình đưa ra năm 2016, trở thành nền tảng cho cuộc cải tổ</p>
+
+<!-- ===================== MÔ HÌNH MỚI ===================== -->
+<section class="newmodel">
+  <div class="section-rule"></div>
+  <span class="num-tag">Phần II</span>
+  <h2>Mô hình mới: Tái phân phối rủi ro <span class="cn">租购并举</span></h2>
+  <p class="lead">Sau khủng hoảng 2021, Trung Quốc chuyển sang hệ thống "thuê và mua song hành". Bản chất kinh tế của nó không phải nhà nước "chịu lỗ vì an sinh", mà là tái phân phối thiệt hại đã có sẵn trong hệ thống — chuyển tài sản từ doanh nghiệp tư và hộ trung lưu sang doanh nghiệp nhà nước, bằng vốn rẻ in ra từ ngân hàng trung ương.</p>
+
+  <ol class="steps">
+    <li><b>Doanh nghiệp BĐS vỡ nợ.</b> Để lại hai loại tài sản dở dang: căn hộ đã bán cho dân nhưng chưa xây xong, và căn hộ hoàn thiện nhưng không bán được (tồn kho thực sự).</li>
+    <li><b>Thiệt hại được phân bổ qua "haircut".</b> Cổ đông doanh nghiệp mất gần hết, trái chủ quốc tế nhận lại 5–15 cent trên mỗi USD, ngân hàng quốc doanh chấp nhận lỗ một phần khoản vay.</li>
+    <li><b>DNNN mua lại tồn kho ở chiết khấu sâu.</b> Thường chỉ 50–65% giá niêm yết gốc — <span class="hl">thấp hơn cả giá thành xây dựng</span>. Doanh nghiệp vỡ nợ chấp nhận vì phương án thay thế là phá sản hoàn toàn.</li>
+    <li><b>Vốn mua đến từ ngân hàng trung ương.</b> DNNN vay qua các ngân hàng chính sách với lãi suất ưu đãi, nguồn gốc là các gói tái cấp vốn của PBOC (xem Phần IV).</li>
+    <li><b>Ưu tiên "đảm bảo giao nhà".</b> Một phần được dùng để hoàn thiện dự án dở dang giao cho người mua gốc — giải tỏa áp lực xã hội; phần tồn kho còn lại mới chuyển thành nhà cho thuê.</li>
+    <li><b>Cho thuê dài hạn rồi quay vòng vốn.</b> Tiền thuê (~3–4% lợi tức trên giá mua) trả lãi vay; tài sản được đóng gói thành REITs bán cho nhà đầu tư tổ chức để thu lại vốn, tái đầu tư cho dự án kế tiếp.</li>
+  </ol>
+
+  <figure>
+    <div class="diagram">
+      <svg viewBox="0 0 760 470" xmlns="http://www.w3.org/2000/svg" font-family="Be Vietnam Pro, sans-serif">
+        <defs>
+          <marker id="arrNew" markerWidth="10" markerHeight="10" refX="7" refY="3.2" orient="auto">
+            <path d="M0,0 L8,3.2 L0,6.4 Z" fill="#5a1414"/>
+          </marker>
+          <marker id="arrGold" markerWidth="10" markerHeight="10" refX="7" refY="3.2" orient="auto">
+            <path d="M0,0 L8,3.2 L0,6.4 Z" fill="#a8801f"/>
+          </marker>
+        </defs>
+
+        <!-- Node A: DN vỡ nợ -->
+        <rect x="30" y="40" width="160" height="60" rx="10" fill="#7a1f1f"/>
+        <text x="110" y="66" text-anchor="middle" font-size="13" font-weight="700" fill="#f4efe6">DN BĐS vỡ nợ</text>
+        <text x="110" y="85" text-anchor="middle" font-size="10.5" fill="#e7c98f">tồn kho + dự án dở dang</text>
+
+        <!-- loss distribution -->
+        <text x="110" y="135" text-anchor="middle" font-size="11" font-weight="700" fill="#5a1414">Thiệt hại phân bổ →</text>
+        <g font-size="10.5" fill="#3d362e">
+          <rect x="20" y="148" width="180" height="22" rx="5" fill="#eed7ce"/>
+          <text x="110" y="163" text-anchor="middle">Cổ đông mất gần hết</text>
+          <rect x="20" y="176" width="180" height="22" rx="5" fill="#eed7ce"/>
+          <text x="110" y="191" text-anchor="middle">Trái chủ: 5–15¢/USD</text>
+          <rect x="20" y="204" width="180" height="22" rx="5" fill="#eed7ce"/>
+          <text x="110" y="219" text-anchor="middle">Ngân hàng: haircut</text>
+          <rect x="20" y="232" width="180" height="22" rx="5" fill="#eed7ce"/>
+          <text x="110" y="247" text-anchor="middle">Trung lưu: mất giá nhà</text>
+        </g>
+
+        <!-- Node B: DNNN mua -->
+        <rect x="300" y="55" width="170" height="64" rx="10" fill="#fbf7ef" stroke="#7a1f1f" stroke-width="1.8"/>
+        <text x="385" y="80" text-anchor="middle" font-size="13" font-weight="700" fill="#1c1814">DNNN mua tồn kho</text>
+        <text x="385" y="100" text-anchor="middle" font-size="11" fill="#7a1f1f" font-weight="600">giá 50–65% (dưới giá thành)</text>
+
+        <!-- PBOC funding from below -->
+        <rect x="300" y="180" width="170" height="54" rx="10" fill="#1c1814"/>
+        <text x="385" y="202" text-anchor="middle" font-size="12.5" font-weight="700" fill="#e7c98f">PBOC · vốn rẻ</text>
+        <text x="385" y="220" text-anchor="middle" font-size="10.5" fill="#d2c8b8">tái cấp vốn ~1,75%</text>
+
+        <!-- Node split -->
+        <rect x="560" y="30" width="180" height="48" rx="10" fill="#fbf7ef" stroke="#1f5a52" stroke-width="1.8"/>
+        <text x="650" y="50" text-anchor="middle" font-size="12" font-weight="700" fill="#1f5a52">Hoàn thiện &amp; giao dân</text>
+        <text x="650" y="67" text-anchor="middle" font-size="10" fill="#6b6253">"đảm bảo giao nhà" 保交楼</text>
+
+        <rect x="560" y="100" width="180" height="48" rx="10" fill="#fbf7ef" stroke="#7a1f1f" stroke-width="1.8"/>
+        <text x="650" y="120" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c1814">Nhà cho thuê giá rẻ</text>
+        <text x="650" y="137" text-anchor="middle" font-size="10" fill="#6b6253">~90% giá thị trường</text>
+
+        <!-- rent -> REITs -->
+        <rect x="560" y="250" width="180" height="48" rx="10" fill="#fbf7ef" stroke="#a8801f" stroke-width="1.8"/>
+        <text x="650" y="270" text-anchor="middle" font-size="12.5" font-weight="700" fill="#a8801f">Tiền thuê (3–4%)</text>
+        <text x="650" y="287" text-anchor="middle" font-size="10" fill="#6b6253">trả lãi vay PBOC</text>
+
+        <rect x="300" y="320" width="170" height="54" rx="10" fill="#fbf7ef" stroke="#a8801f" stroke-width="1.8"/>
+        <text x="385" y="342" text-anchor="middle" font-size="12.5" font-weight="700" fill="#a8801f">Đóng gói REITs</text>
+        <text x="385" y="360" text-anchor="middle" font-size="10.5" fill="#6b6253">thu lại 70–80% vốn</text>
+
+        <rect x="300" y="408" width="170" height="40" rx="10" fill="#1f5a52"/>
+        <text x="385" y="433" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4efe6">Quay vòng vốn ↺</text>
+
+        <!-- arrows -->
+        <path d="M190,70 L295,82" fill="none" stroke="#5a1414" stroke-width="2.2" marker-end="url(#arrNew)"/>
+        <path d="M385,180 L385,123" fill="none" stroke="#a8801f" stroke-width="2.2" marker-end="url(#arrGold)"/>
+        <path d="M470,75 L556,55" fill="none" stroke="#5a1414" stroke-width="2.2" marker-end="url(#arrNew)"/>
+        <path d="M470,95 L556,118" fill="none" stroke="#5a1414" stroke-width="2.2" marker-end="url(#arrNew)"/>
+        <path d="M650,148 L650,246" fill="none" stroke="#a8801f" stroke-width="2.2" marker-end="url(#arrGold)"/>
+        <path d="M558,290 Q480,330 472,338" fill="none" stroke="#a8801f" stroke-width="2.2" marker-end="url(#arrGold)"/>
+        <path d="M385,374 L385,404" fill="none" stroke="#1f5a52" stroke-width="2.2" marker-end="url(#arrGold)"/>
+        <path d="M300,432 Q150,420 130,250 L130,105" fill="none" stroke="#1f5a52" stroke-width="1.6" stroke-dasharray="5 4"/>
+        <text x="150" y="160" font-size="10" fill="#1f5a52" font-style="italic">vốn tái đầu tư</text>
+      </svg>
+    </div>
+    <figcaption>Dòng chảy mô hình mới: thiệt hại của bong bóng được phân bổ về khu vực tư nhân và hộ gia đình, trong khi DNNN thâu tóm tài sản giá rẻ bằng vốn ngân hàng trung ương và quay vòng qua REITs.</figcaption>
+  </figure>
+
+  <div class="glossary">
+    <h4><svg viewBox="0 0 24 24" fill="none" stroke="#c9a23f" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>Thuật ngữ — Mô hình mới</h4>
+    <dl>
+      <dt>PBOC <span>(People's Bank of China)</span></dt>
+      <dd>Ngân hàng Nhân dân Trung Quốc — ngân hàng trung ương của Trung Quốc, đóng vai trò bơm vốn rẻ cho chương trình qua các công cụ tái cấp vốn.</dd>
+      <dt>REITs <span>(Real Estate Investment Trusts)</span></dt>
+      <dd>Quỹ đầu tư tín thác bất động sản. DNNN gom các dự án cho thuê thành một quỹ rồi bán cổ phần cho nhà đầu tư tổ chức (quỹ hưu trí, bảo hiểm) để thu lại vốn mà không cần bán đứt tài sản.</dd>
+      <dt>SOE <span>(State-Owned Enterprise)</span></dt>
+      <dd>Doanh nghiệp nhà nước — đóng vai "kỵ sĩ trắng" mua lại tồn kho và vận hành hệ thống nhà cho thuê dài hạn.</dd>
+      <dt>"Đảm bảo giao nhà" <span>(保交楼 / Guarantee Delivery)</span></dt>
+      <dd>Chính sách ưu tiên hoàn thiện các dự án đã bán cho dân nhưng dở dang, nhằm tránh làn sóng "đình công trả góp" và bất ổn xã hội.</dd>
+    </dl>
+  </div>
+</section>
+
+<!-- ===================== PHẦN III: CÂU HỎI TRUNG TÂM ===================== -->
+<section>
+  <div class="section-rule"></div>
+  <span class="num-tag">Phần III</span>
+  <h2>Làm sao mua "nhà giá cao" để cho thuê giá rẻ?</h2>
+  <p class="lead">Nếu nhà nước phải trả giá thị trường gốc thì mô hình không thể vận hành. Cốt lõi nằm ở chỗ: doanh nghiệp BĐS đang vỡ nợ không còn vị thế đàm phán, nên buộc phải bán dưới giá thành.</p>
+
+  <p>Hãy lấy một ví dụ số cụ thể cho một căn hộ ở thành phố hạng 2:</p>
+
+  <div class="calc">
+    <div class="calc-row head"><span>Hạng mục</span><span class="v">Giá trị (NDT)</span></div>
+    <div class="calc-row"><span>Giá thành xây dựng thực tế <em style="color:#6b6253">(đất 600k + xây 400k + tài chính 200k)</em></span><span class="v">1.200.000</span></div>
+    <div class="calc-row"><span>Giá niêm yết gốc của doanh nghiệp <em style="color:#6b6253">(lãi gộp dự kiến 50%)</em></span><span class="v">1.800.000</span></div>
+    <div class="calc-row"><span>Giá rao hiện tại — vẫn không có người mua</span><span class="v red">1.500.000</span></div>
+    <div class="calc-row total"><span>Giá DNNN đàm phán mua lại <em style="color:#6b6253;font-weight:400">(~55–65%, dưới giá thành)</em></span><span class="v red">800.000 – 1.000.000</span></div>
+  </div>
+
+  <p>Doanh nghiệp BĐS chấp nhận mức này vì phương án thay thế còn tệ hơn: phá sản hoàn toàn, cổ đông mất tất cả. Nhận 800 nghìn vẫn còn tiền trả lương công nhân, nhà cung cấp và một phần ngân hàng. Sau khi mua ở 800 nghìn, DNNN cho thuê ra 3.000–4.000 NDT/tháng — tương đương <span class="hl">~3,5% lợi tức/năm</span>, đủ trả lãi vay PBOC 2,5–3%/năm. Biên lợi nhuận mỏng nhưng dương.</p>
+
+  <h3>Vậy phần lỗ ai gánh?</h3>
+  <p>Đây chính là lời giải cho câu hỏi "ai chịu thiệt". Khoản chênh lệch giữa giá thành (1,2 triệu) và giá bán (0,8 triệu) không biến mất — nó được phân bổ về bốn nhóm:</p>
+
+  <div class="losers">
+    <div class="lcard"><div class="who">Cổ đông doanh nghiệp BĐS</div><div class="what">Tài sản ròng bốc hơi. Cổ phiếu Evergrande mất ~99%, Country Garden mất ~90% giá trị.</div></div>
+    <div class="lcard"><div class="who">Trái chủ quốc tế</div><div class="what">Trong tái cơ cấu nợ thường chỉ nhận lại 5–15 cent trên mỗi USD đã cho vay.</div></div>
+    <div class="lcard"><div class="who">Ngân hàng thương mại</div><div class="what">Phải "haircut" — thu hồi không đầy đủ và trích lập nợ xấu. Vì đa số là quốc doanh, nhà nước có thể buộc nhận lỗ này.</div></div>
+    <div class="lcard"><div class="who">Người mua nhà gốc</div><div class="what">Nhận nhà hoàn thiện muộn 2–3 năm, đôi khi chất lượng kém hơn cam kết ban đầu.</div></div>
+  </div>
+
+  <div class="callout">
+    <div class="ct">Điểm mấu chốt</div>
+    <p style="margin:0">Nhà nước về danh nghĩa "mua giá rẻ", nhưng thực chất là người thâu tóm cuối cùng của một hệ thống tài chính đang sụp đổ. Họ không trả đủ kỳ vọng của doanh nghiệp — họ chỉ trả vừa đủ để giải phóng tồn kho và cứu một phần ngân hàng. Phần thiệt hại đã được "trừ sẵn" vào giá mua. Đó là lý do về mặt kế toán, mô hình này chạy được.</p>
+  </div>
+</section>
+
+<!-- ===================== PHẦN IV: PBOC / PSL ===================== -->
+<section>
+  <div class="section-rule"></div>
+  <span class="num-tag">Phần IV</span>
+  <h2>Vũ khí riêng của Bắc Kinh: PSL <span class="cn">抵押补充贷款</span></h2>
+  <p class="lead">Trung Quốc có một công cụ mà các nền kinh tế phương Tây không có: PSL — Pledged Supplementary Lending, tạm dịch "cho vay bổ sung có thế chấp". Đây là một dạng nới lỏng định lượng có mục tiêu (targeted QE).</p>
+
+  <p>Qua PSL, ngân hàng trung ương PBOC tạo tiền điện tử cho ba ngân hàng chính sách — Ngân hàng Phát triển Trung Quốc, Ngân hàng Phát triển Nông nghiệp, Ngân hàng Xuất nhập khẩu — vay ưu đãi để thực hiện chính sách của chính phủ. Các ngân hàng này cho DNNN vay lại để mua tồn kho và xây dựng.</p>
+
+  <p>Điều đáng chú ý: từ <strong>2014–2018</strong>, PBOC dùng chính công cụ PSL này để tài trợ chương trình "cải tạo khu ổ chuột" (棚改) — đền bù bằng tiền mặt cho dân ở khu cũ. Dòng tiền đó tràn vào thị trường và <span class="hl">chính là một trong những nguyên nhân thổi bùng bong bóng 2016–2020</span>. Giờ đây PBOC dùng cùng công cụ ấy theo chiều ngược lại — để hấp thụ tồn kho do bong bóng tạo ra. Cùng một vòi nước: lần trước bơm vào, lần này hút ra.</p>
+
+  <p>Đây là lợi thế của Trung Quốc so với Mỹ hay Anh: tài khoản vốn đóng, hệ thống ngân hàng quốc doanh, và ngân hàng trung ương dưới sự điều phối của Đảng cho phép bơm hoặc hút tiền theo mục tiêu chính sách mà không bị thị trường tỷ giá trừng phạt — như điều đã xảy ra với Anh đầu năm 2022.</p>
+
+  <div class="glossary">
+    <h4><svg viewBox="0 0 24 24" fill="none" stroke="#c9a23f" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>Thuật ngữ — Công cụ tài chính</h4>
+    <dl>
+      <dt>PSL <span>(Pledged Supplementary Lending / 抵押补充贷款)</span></dt>
+      <dd>Cơ chế PBOC tạo tiền cho các ngân hàng chính sách vay có thế chấp, để cấp vốn cho các mục tiêu chính sách cụ thể — một dạng "in tiền có định hướng".</dd>
+      <dt>Các gói tái cấp vốn chính</dt>
+      <dd>Gói 300 tỷ NDT tái cho vay cho nhà ở giá phải chăng; gói 500 tỷ NDT bổ sung cho cải tạo đô thị và nhà ở xã hội; cùng các khoản vay ưu đãi cho DNNN mua tồn kho.</dd>
+    </dl>
+  </div>
+</section>
+
+<!-- ===================== PHẦN V: ĐẤT & RỦI RO ===================== -->
+<section>
+  <div class="section-rule"></div>
+  <span class="num-tag">Phần V</span>
+  <h2>Đất ở đâu ra — và rủi ro còn lại</h2>
+  <p class="lead">Toàn bộ đất đô thị ở Trung Quốc thuộc sở hữu nhà nước. "Mua nhà" thực chất là mua quyền sử dụng 70 năm. Đây là chìa khóa khiến bài toán chi phí khác hẳn các nền kinh tế thị trường.</p>
+
+  <p>Khi giao đất cho dự án nhà ở xã hội, chính quyền dùng cơ chế <strong>"giao đất" (划拨用地)</strong> thay vì <strong>"bán quyền sử dụng đất" (出让用地)</strong>. Đất giao có thể miễn hoặc gần như miễn tiền sử dụng đất — đây là khoản trợ cấp ẩn lớn nhất, loại bỏ phần chi phí đất vốn chiếm 40–60% giá nhà thương mại. Bốn nguồn đất chính gồm: đất giao mới gần như miễn phí; chuyển đổi tồn kho (không cần đất mới); cải tạo công trình hiện có như khách sạn ế, văn phòng trống; và cải tạo "làng trong phố" (城中村改造).</p>
+
+  <p>Năm 2024, Bộ Tài nguyên còn cho phép địa phương dùng trái phiếu đặc biệt để mua lại đất chưa xây từ doanh nghiệp không còn khả năng phát triển — đất này được tái đấu giá ở mức thấp hơn, chuyển sang nhà ở xã hội, hoặc giữ làm dự trữ chờ thị trường hồi phục.</p>
+
+  <h3>Mảnh ghép còn dang dở</h3>
+  <p>Phần rủi ro lớn nhất vẫn chưa được giải quyết là <strong>chính quyền địa phương</strong>. Họ đã mất mô hình tài chính đất đai nhưng chưa có nguồn thu thay thế tương đương về quy mô. Thuế bất động sản thường niên — giải pháp thay thế tự nhiên — đã được thí điểm ở Thượng Hải và Trùng Khánh từ 2011 nhưng chưa triển khai toàn quốc vì lo ngại làm giá nhà sụp thêm. Trong lúc chờ đợi, địa phương vận hành bằng cách phát thêm trái phiếu đặc biệt, tích lũy nợ ẩn (LGFV debt) mà IMF ước tính ở mức 60–90 nghìn tỷ NDT.</p>
+
+  <div class="glossary">
+    <h4><svg viewBox="0 0 24 24" fill="none" stroke="#c9a23f" stroke-width="2"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>Thuật ngữ — Đất &amp; nợ</h4>
+    <dl>
+      <dt>Giao đất vs Bán quyền sử dụng đất <span>(划拨 vs 出让)</span></dt>
+      <dd>"Giao đất" cấp gần như miễn phí cho mục đích công ích như nhà ở xã hội; "bán quyền sử dụng đất" là đấu giá thương mại có thu tiền — nguồn của tài chính đất đai cũ.</dd>
+      <dt>LGFV <span>(Local Government Financing Vehicle / 地方政府融资平台)</span></dt>
+      <dd>Công ty tài chính do chính quyền địa phương lập ra để vay nợ và đầu tư hạ tầng — nơi tích tụ phần lớn "nợ ẩn" của địa phương Trung Quốc.</dd>
+    </dl>
+  </div>
+</section>
+
+<!-- ===================== PHẦN VI: AI THIỆT AI HƯỞNG ===================== -->
+<section>
+  <div class="section-rule"></div>
+  <span class="num-tag">Phần VI</span>
+  <h2>Tổng kết: Ai thiệt, ai hưởng lợi</h2>
+  <p class="lead">Bản chất cuộc chuyển đổi là một dạng quốc hữu hóa một phần thị trường bất động sản — chuyển tài sản từ doanh nghiệp tư và hộ trung lưu sang khu vực nhà nước, dưới vỏ bọc an sinh xã hội.</p>
+
+  <div class="twocol">
+    <div class="panel win">
+      <h4>Hưởng lợi</h4>
+      <ul>
+        <li><b>Người trẻ, lao động nhập cư, sinh viên mới ra trường:</b> nhóm chưa có tài sản, nay tiếp cận được nhà thuê dưới 70m² giá thấp hơn thị trường 10–30%.</li>
+        <li><b>Doanh nghiệp nhà nước (SOE):</b> nhận chuyển nhượng tài sản giá rẻ, được cấp vốn ưu đãi, mở rộng vai trò.</li>
+        <li><b>Trung ương:</b> giải quyết cùng lúc tồn kho, ổn định xã hội, kích thích tiêu dùng, hỗ trợ tỷ lệ sinh.</li>
+        <li><b>Các đô thị cạnh tranh nhân tài:</b> giữ chân được kỹ sư, lao động chất lượng cao.</li>
+      </ul>
+    </div>
+    <div class="panel lose">
+      <h4>Chịu thiệt</h4>
+      <ul>
+        <li><b>Trung lưu đã mua nhà ở đỉnh 2017–2021:</b> nhóm thiệt nặng nhất — tài sản (60–70% của cải hộ gia đình) mất giá trong khi vẫn ôm khoản vay lớn.</li>
+        <li><b>Doanh nghiệp BĐS tư nhân:</b> Evergrande, Country Garden, Sunac… vỡ nợ, bị DNNN thay thế.</li>
+        <li><b>Chính quyền địa phương (ngắn–trung hạn):</b> mất nguồn thu tài chính đất đai, chưa có gì thay thế, nợ ẩn phình to.</li>
+        <li><b>Nhà đầu cơ &amp; chủ nhà cho thuê tư nhân:</b> cạnh tranh từ nguồn cung trợ cấp, bị siết quản lý.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="pullquote" style="margin:36px auto 18px">Đây không phải nhà nước chịu lỗ vì an sinh, mà là tái phân phối thiệt hại đã có sẵn trong hệ thống</div>
+
+  <p>Vì giá mua đã trừ sẵn phần thiệt hại của bong bóng, mô hình "chạy được" về mặt kế toán: đất gần như miễn phí, tiền thuê đủ trả lãi vay siêu rẻ từ ngân hàng trung ương, và REITs cho phép quay vòng vốn liên tục. Nếu triển khai thành công, đây sẽ là một trong những cuộc cải tổ sâu rộng nhất của thị trường bất động sản Trung Quốc trong nhiều thập kỷ. Nếu thất bại — nếu kinh tế yếu khiến dân không thuê nổi cả mức 90% giá thị trường, hoặc địa phương không tìm được nguồn thu thay thế — nó sẽ cộng thêm vào núi nợ ẩn đang chờ xử lý.</p>
+</section>
+
+<footer>
+  <p><b>Nguồn &amp; bối cảnh:</b> Bài viết tổng hợp từ bài báo gốc của VnEconomy ("Trung Quốc đang bước vào kỷ nguyên nhà cho thuê", 29/5/2026), hướng dẫn của Quốc vụ viện Trung Quốc (7/2021 &amp; 7/2025), Kế hoạch 5 năm lần thứ 14, cùng kiến thức nền về hệ thống tài chính – bất động sản Trung Quốc (chính sách "Ba lằn ranh đỏ", khủng hoảng Evergrande, công cụ PSL của PBOC, thị trường REITs, và ước tính nợ LGFV của IMF).</p>
+  <p style="margin-top:10px;color:var(--muted)">Tài liệu mang tính phân tích tham khảo, không phải tư vấn đầu tư. Các con số minh họa được làm tròn để dễ hình dung.</p>
+</footer>
+
+</div>
+</body>
+</html>
