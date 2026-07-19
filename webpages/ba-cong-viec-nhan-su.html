@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ba lối rẽ nhân sự — Heineken · Frasers · OnPoint</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F4EEE0;
+    --paper-deep:#ECE3D0;
+    --card:#FBF7EC;
+    --ink:#2A211C;
+    --muted:#7C6E60;
+    --oxblood:#6E1F23;
+    --oxblood-bright:#8C2A2E;
+    --gold:#B08532;
+    --gold-soft:#C9A959;
+    --rule:#D8CBB2;
+    --shadow:rgba(60,40,25,.10);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:
+      radial-gradient(circle at 15% 10%, rgba(176,133,50,.05), transparent 40%),
+      radial-gradient(circle at 85% 90%, rgba(110,31,35,.045), transparent 45%),
+      var(--paper);
+    color:var(--ink);
+    font-family:"Newsreader",Georgia,serif;
+    font-size:19px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:820px;margin:0 auto;padding:0 26px}
+
+  /* ---------- Masthead ---------- */
+  header.masthead{
+    padding:64px 0 38px;
+    text-align:center;
+    border-bottom:3px double var(--oxblood);
+  }
+  .eyebrow{
+    font-family:"Be Vietnam Pro",sans-serif;
+    font-size:12.5px;letter-spacing:.32em;text-transform:uppercase;
+    color:var(--oxblood);font-weight:600;
+  }
+  .eyebrow::before,.eyebrow::after{content:"—";margin:0 .7em;color:var(--gold)}
+  h1.title{
+    font-family:"Playfair Display",serif;font-weight:900;
+    font-size:clamp(38px,7vw,68px);line-height:1.02;
+    margin:.28em 0 .18em;letter-spacing:-.01em;
+  }
+  h1.title em{font-style:italic;color:var(--oxblood);font-weight:500}
+  .dek{
+    font-family:"Newsreader",serif;font-style:italic;font-size:20px;
+    color:var(--muted);max-width:560px;margin:0 auto;
+  }
+  .dateline{
+    font-family:"Be Vietnam Pro",sans-serif;font-size:12px;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
+    margin-top:26px;
+  }
+  .dateline b{color:var(--oxblood)}
+
+  /* ---------- Section scaffolding ---------- */
+  section{padding:52px 0}
+  section + section{border-top:1px solid var(--rule)}
+  .sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:8px}
+  .sec-num{
+    font-family:"Be Vietnam Pro",sans-serif;font-weight:700;font-size:13px;
+    color:var(--gold);letter-spacing:.1em;
+    border:1px solid var(--gold-soft);border-radius:2px;
+    padding:3px 8px;flex:none;
+  }
+  h2{
+    font-family:"Playfair Display",serif;font-weight:700;
+    font-size:clamp(27px,4.5vw,38px);line-height:1.1;letter-spacing:-.01em;
+  }
+  h2 em{font-style:italic;color:var(--oxblood)}
+  .sec-sub{
+    font-family:"Be Vietnam Pro",sans-serif;font-size:13.5px;color:var(--muted);
+    margin:10px 0 30px;max-width:640px;line-height:1.55;
+  }
+  p{margin:0 0 16px}
+  p .lead{font-weight:500}
+  strong{font-weight:500;color:var(--oxblood)}
+
+  /* ---------- At-a-glance table ---------- */
+  .glance{width:100%;border-collapse:collapse;font-size:15px;margin-top:6px}
+  .glance th,.glance td{
+    text-align:left;padding:13px 14px;vertical-align:top;
+    border-bottom:1px solid var(--rule);
+  }
+  .glance thead th{
+    font-family:"Playfair Display",serif;font-size:18px;font-weight:700;
+    border-bottom:2px solid var(--oxblood);
+  }
+  .glance thead th:first-child{
+    font-family:"Be Vietnam Pro",sans-serif;font-size:11px;font-weight:600;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+    font-style:normal;
+  }
+  .glance tbody th{
+    font-family:"Be Vietnam Pro",sans-serif;font-weight:600;font-size:12.5px;
+    color:var(--muted);letter-spacing:.02em;width:130px;
+  }
+  .glance td{font-family:"Be Vietnam Pro",sans-serif;font-size:14px;line-height:1.45}
+  .glance tbody tr:nth-child(even){background:rgba(236,227,208,.4)}
+  .co-hei{color:var(--oxblood)}
+  .co-fra{color:var(--oxblood)}
+  .co-onp{color:var(--oxblood)}
+  .table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+
+  /* ---------- Company dossiers ---------- */
+  .dossier{
+    background:var(--card);border:1px solid var(--rule);
+    border-radius:3px;padding:30px 30px 26px;margin-bottom:26px;
+    box-shadow:0 2px 14px var(--shadow);
+    position:relative;overflow:hidden;
+  }
+  .dossier::before{
+    content:"";position:absolute;left:0;top:0;bottom:0;width:5px;
+    background:linear-gradient(var(--oxblood),var(--gold));
+  }
+  .dossier h3{
+    font-family:"Playfair Display",serif;font-weight:700;font-size:26px;
+    line-height:1.05;margin-bottom:3px;
+  }
+  .dossier .role{
+    font-family:"Be Vietnam Pro",sans-serif;font-size:13px;font-weight:600;
+    color:var(--gold);letter-spacing:.02em;margin-bottom:16px;
+  }
+  .dossier p{font-size:16.5px;margin-bottom:13px}
+  .tags{display:flex;flex-wrap:wrap;gap:7px;margin:4px 0 16px}
+  .tag{
+    font-family:"Be Vietnam Pro",sans-serif;font-size:11px;font-weight:500;
+    letter-spacing:.04em;background:var(--paper-deep);color:var(--ink);
+    padding:4px 10px;border-radius:20px;border:1px solid var(--rule);
+  }
+  .risk{
+    font-family:"Be Vietnam Pro",sans-serif;font-size:13.5px;line-height:1.5;
+    background:rgba(110,31,35,.055);border-left:3px solid var(--oxblood);
+    padding:12px 15px;border-radius:0 3px 3px 0;margin-top:4px;
+  }
+  .risk b{
+    display:block;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--oxblood);margin-bottom:4px;font-weight:700;
+  }
+
+  /* ---------- Title analysis ---------- */
+  .title-grid{display:grid;gap:16px;margin-top:6px}
+  .tcard{
+    display:grid;grid-template-columns:64px 1fr;gap:18px;align-items:start;
+    padding:18px 0;border-bottom:1px solid var(--rule);
+  }
+  .tcard:last-child{border-bottom:none}
+  .rank{
+    font-family:"Playfair Display",serif;font-weight:900;font-size:44px;
+    color:var(--gold-soft);line-height:.9;text-align:center;
+  }
+  .tcard h4{
+    font-family:"Be Vietnam Pro",sans-serif;font-weight:700;font-size:15px;
+    margin-bottom:4px;
+  }
+  .tcard h4 span{color:var(--gold);font-weight:600}
+  .tcard p{font-size:15.5px;margin:0}
+
+  /* ---------- Interview questions ---------- */
+  .qblock{margin-bottom:38px}
+  .qblock:last-child{margin-bottom:0}
+  .qhead{
+    display:flex;align-items:center;gap:14px;
+    padding-bottom:10px;margin-bottom:20px;border-bottom:2px solid var(--oxblood);
+  }
+  .qhead .name{font-family:"Playfair Display",serif;font-weight:700;font-size:24px}
+  .qhead .stamp{
+    margin-left:auto;font-family:"Be Vietnam Pro",sans-serif;font-size:10.5px;
+    font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--oxblood);border:1px solid var(--oxblood);
+    padding:4px 10px;border-radius:2px;transform:rotate(-1.5deg);
+  }
+  ol.qs{list-style:none;counter-reset:q}
+  ol.qs > li{
+    counter-increment:q;position:relative;
+    padding:0 0 20px 46px;margin-bottom:20px;
+    border-bottom:1px dotted var(--rule);
+  }
+  ol.qs > li:last-child{border-bottom:none;margin-bottom:0}
+  ol.qs > li::before{
+    content:counter(q);position:absolute;left:0;top:-3px;
+    font-family:"Playfair Display",serif;font-weight:700;font-size:22px;
+    color:var(--oxblood);
+    width:32px;height:32px;line-height:32px;text-align:center;
+    border:1.5px solid var(--gold-soft);border-radius:50%;
+  }
+  .q{font-family:"Newsreader",serif;font-size:17.5px;line-height:1.5;margin-bottom:7px}
+  .q em{color:var(--oxblood);font-style:italic}
+  .why{
+    font-family:"Be Vietnam Pro",sans-serif;font-size:12.5px;color:var(--muted);
+    line-height:1.5;padding-left:12px;border-left:2px solid var(--gold-soft);
+  }
+  .why b{color:var(--gold);font-weight:600;letter-spacing:.04em}
+
+  /* ---------- Callout / closing ---------- */
+  .flags{
+    background:var(--card);border:1px dashed var(--oxblood-bright);
+    border-radius:3px;padding:24px 26px;margin-top:8px;
+  }
+  .flags h4{
+    font-family:"Be Vietnam Pro",sans-serif;font-size:12px;font-weight:700;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--oxblood);
+    margin-bottom:14px;
+  }
+  .flags ul{list-style:none}
+  .flags li{
+    font-family:"Be Vietnam Pro",sans-serif;font-size:14px;line-height:1.5;
+    padding-left:24px;position:relative;margin-bottom:11px;
+  }
+  .flags li:last-child{margin-bottom:0}
+  .flags li::before{
+    content:"⚑";position:absolute;left:0;top:0;color:var(--oxblood-bright);font-size:13px;
+  }
+
+  blockquote{
+    font-family:"Playfair Display",serif;font-style:italic;font-weight:500;
+    font-size:clamp(20px,3.4vw,26px);line-height:1.35;
+    color:var(--oxblood);text-align:center;
+    max-width:640px;margin:8px auto 0;padding:6px 0;
+  }
+
+  footer{
+    text-align:center;padding:44px 0 60px;border-top:3px double var(--oxblood);
+    margin-top:16px;
+  }
+  footer .mark{
+    font-family:"Playfair Display",serif;font-weight:900;font-size:22px;color:var(--oxblood);
+  }
+  footer p{
+    font-family:"Be Vietnam Pro",sans-serif;font-size:11.5px;letter-spacing:.08em;
+    color:var(--muted);text-transform:uppercase;margin:8px 0 0;
+  }
+  footer .disc{text-transform:none;letter-spacing:0;font-style:normal;max-width:560px;
+    margin:16px auto 0;font-size:12px;line-height:1.55;color:var(--muted)}
+
+  /* ---------- Load animation ---------- */
+  @media (prefers-reduced-motion:no-preference){
+    .fade{opacity:0;transform:translateY(14px);animation:rise .7s ease forwards}
+    header.masthead .eyebrow{animation-delay:.05s}
+    header.masthead h1{animation-delay:.15s}
+    header.masthead .dek{animation-delay:.28s}
+    header.masthead .dateline{animation-delay:.4s}
+    @keyframes rise{to{opacity:1;transform:none}}
+  }
+
+  @media (max-width:600px){
+    body{font-size:17px}
+    .wrap{padding:0 18px}
+    .dossier{padding:24px 22px}
+    .tcard{grid-template-columns:44px 1fr;gap:12px}
+    .rank{font-size:34px}
+    ol.qs > li{padding-left:40px}
+    .qhead .stamp{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="eyebrow fade">Hồ sơ đối chiếu nghề nghiệp</div>
+    <h1 class="title fade">Ba lối rẽ<br><em>nhân sự</em></h1>
+    <p class="dek fade">Heineken · Frasers Property · OnPoint — cùng một khối People, ba giai đoạn doanh nghiệp hoàn toàn khác nhau.</p>
+    <div class="dateline fade">Phân tích &amp; câu hỏi phỏng vấn · <b>Ho Chi Minh City</b> · 2026</div>
+  </div>
+</header>
+
+<!-- 01 · OVERVIEW -->
+<section>
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">01</span><h2>Bức tranh <em>tổng thể</em></h2></div>
+    <p class="sec-sub">Ba tin tuyển dụng cùng xuất hiện trong một lần tìm kiếm, nhưng chọn tin nào thực chất là chọn <em>kiểu doanh nghiệp</em> và <em>giai đoạn sự nghiệp</em> bạn muốn bước vào.</p>
+    <div class="table-scroll">
+    <table class="glance">
+      <thead>
+        <tr><th>Tiêu chí</th><th class="co-hei">Heineken</th><th class="co-fra">Frasers</th><th class="co-onp">OnPoint</th></tr>
+      </thead>
+      <tbody>
+        <tr><th>Cấp bậc title</th><td>Cao nhất — <em>Head of</em></td><td>Trung–cao — Sr Manager</td><td>Trung–cao — Sr Manager</td></tr>
+        <tr><th>Bản chất vai trò</th><td>HRBP quy mô lớn</td><td>HRBP + Đào tạo &amp; Phát triển</td><td>OD / Chuyển đổi tổ chức</td></tr>
+        <tr><th>Sức khỏe gần đây</th><td>Mạnh nhưng ngành gió ngược; vừa tái cấu trúc</td><td>Ổn định; đòn bẩy tập đoàn cao</td><td>Tăng trưởng nóng; hậu thuẫn Temasek</td></tr>
+        <tr><th>Prestige thương hiệu</th><td>Cao nhất</td><td>Cao (B2B)</td><td>Đang lên</td></tr>
+        <tr><th>Rủi ro / biến động</th><td>Trung bình (ngành khó)</td><td>Thấp</td><td>Cao nhất</td></tr>
+        <tr><th>Nhịp độ</th><td>Chín, chậm</td><td>Đều</td><td>Nhanh, năng động</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+</section>
+
+<!-- 02 · DOSSIERS -->
+<section>
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">02</span><h2>Ba hồ sơ <em>doanh nghiệp</em></h2></div>
+    <p class="sec-sub">Tóm lược bản chất kinh doanh, diễn biến vài năm gần đây, và rủi ro cốt lõi của mỗi bên — nền tảng để đặt câu hỏi phỏng vấn đúng chỗ.</p>
+
+    <div class="dossier">
+      <h3>Heineken Vietnam</h3>
+      <div class="role">Head of People Business Partner – Commerce · TP.HCM · On-site</div>
+      <p>Liên doanh giữa tập đoàn Heineken (Hà Lan) và Satra (giữ 40%), hoạt động từ 1991. Việt Nam là thị trường lớn thứ hai toàn cầu của Heineken, chỉ sau Mexico; đã đầu tư hơn 1 tỷ euro và đóng góp khoảng 1,04% GDP.</p>
+      <p>Ngành bia chịu cú sốc kép từ COVID và <strong>Nghị định 100</strong> (kiểm soát nồng độ cồn khi lái xe), khiến doanh số toàn ngành sụt giảm. Lợi nhuận 2023 ước giảm ~47%; tháng 6/2024 Heineken <strong>tạm dừng nhà máy Quảng Nam</strong> để tinh giản. Năm 2024 phục hồi ~26% (ước ~6.500 tỷ đồng), thương hiệu Bia Việt tăng gần 60% sản lượng.</p>
+      <div class="tags"><span class="tag">Bia &amp; nước giải khát</span><span class="tag">Thị trường #2 toàn cầu</span><span class="tag">~3.000 nhân viên</span><span class="tag">Vừa tái cấu trúc</span></div>
+      <div class="risk"><b>Rủi ro cốt lõi</b>Gió ngược mang tính cấu trúc (chính sách chống cồn không đảo ngược). Vai trò HR có thể nghiêng về tối ưu hóa/tái cấu trúc nhân sự hơn là mở rộng.</div>
+    </div>
+
+    <div class="dossier">
+      <h3>Frasers Property Vietnam</h3>
+      <div class="role">Senior Manager, P&amp;C Business Partner, Talent Development &amp; Learning · TP.HCM · On-site</div>
+      <p>Nhánh của Frasers Property Limited — tập đoàn bất động sản Singapore niêm yết SGX (mã TQ5), thuộc quyền kiểm soát của tỷ phú Thái Charoen Sirivadhanabhakdi. Tổng tài sản tập đoàn ~39,7 tỷ SGD; lãi FY25 tăng 17,8% lên 243,1 triệu SGD.</p>
+      <p>Tại Việt Nam hơn hai thập kỷ, ba mảng: công nghiệp, thương mại, nhà ở. Mảng công nghiệp/logistics đang mở rộng mạnh (hướng tới gần 1 triệu m² vào 2028). Điểm cần lưu ý: <strong>đòn bẩy tập đoàn cao</strong> — nợ ròng/vốn chủ 89,2% tại 30/9/2025.</p>
+      <div class="tags"><span class="tag">Bất động sản đa quốc gia</span><span class="tag">Đậm ESG</span><span class="tag">Nhịp ổn định</span><span class="tag">Ma trận "ONE FRASERS"</span></div>
+      <div class="risk"><b>Rủi ro cốt lõi</b>Đòn bẩy cao &amp; tái cân bằng danh mục có thể siết ngân sách L&amp;D/headcount. Review nhân viên đề cập chất lượng quản lý không đồng đều và thăng tiến thiên vị.</div>
+    </div>
+
+    <div class="dossier">
+      <h3>OnPoint E-commerce</h3>
+      <div class="role">Senior OD Manager (Design &amp; Transformation) · TP.HCM · On-site</div>
+      <p>Thành lập 2017, là <strong>e-commerce enabler</strong> hàng đầu Việt Nam — vận hành trọn gói giúp thương hiệu bán online (gian hàng sàn TMĐT, marketing số, chăm sóc khách hàng, kho vận, xử lý đơn). Hậu thuẫn bởi SeaTown (quỹ thuộc Temasek); Series B 50 triệu USD năm 2022.</p>
+      <p>Tháng 8/2024 đoạt giải Vietnam's Best Managed Companies. Tháng 12/2024 <strong>thâu tóm 51% CREA</strong> — enabler hàng đầu Thái Lan; hợp lực phục vụ hơn 250 thương hiệu, 600+ nhân sự in-house và 1.000+ thuê ngoài, tham vọng mở rộng khu vực.</p>
+      <div class="tags"><span class="tag">TMĐT / công nghệ</span><span class="tag">Scaleup</span><span class="tag">Temasek-backed</span><span class="tag">Vừa M&amp;A xuyên biên giới</span></div>
+      <div class="risk"><b>Rủi ro cốt lõi</b>Phụ thuộc vốn đầu tư, ngành TMĐT cạnh tranh khốc liệt, và bài toán tích hợp hậu M&amp;A (văn hóa &amp; vận hành Việt Nam–Thái Lan). Biến động cao nhất trong ba.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 · TITLE ANALYSIS -->
+<section>
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">03</span><h2>Đọc kỹ <em>ba title</em></h2></div>
+    <p class="sec-sub">Cùng nằm trong khối People nhưng ba bản chất công việc khác nhau. Xếp theo cấp bậc &amp; độ chuyên biệt:</p>
+    <div class="title-grid">
+      <div class="tcard">
+        <div class="rank">I</div>
+        <div>
+          <h4>Head of People Business Partner – Commerce <span>· Heineken</span></h4>
+          <p>Chữ <strong>"Head of"</strong> đứng đầu ⇒ cấp cao nhất trong ba tin, thường quản lý một team HRBP và có ghế trong ban lãnh đạo khối. "Commerce" là mảng thương mại/bán hàng — đông nhân sự nhất. HRBP kinh điển nhưng ở quy mô &amp; cấp bậc lớn. Badge <em>"You'd be a top applicant"</em> cho thấy hồ sơ bạn khớp mạnh.</p>
+        </div>
+      </div>
+      <div class="tcard">
+        <div class="rank">II</div>
+        <div>
+          <h4>Senior Manager, P&amp;C BP + Talent Development <span>· Frasers</span></h4>
+          <p>Cấp Senior Manager, vai trò <strong>lai hai mảng</strong>: HRBP + đào tạo/phát triển nhân tài. Ưu điểm là đa dạng kỹ năng; nhược điểm là hai chiếc mũ dễ khiến trọng tâm bị chia — cần hỏi rõ nguồn lực đi kèm.</p>
+        </div>
+      </div>
+      <div class="tcard">
+        <div class="rank">III</div>
+        <div>
+          <h4>Senior OD Manager (Design &amp; Transformation) <span>· OnPoint</span></h4>
+          <p><strong>OD = Organizational Development</strong> — KHÔNG phải HRBP thuần. Trọng tâm là thiết kế cơ cấu tổ chức, quản trị thay đổi, chuyển đổi. Đặt cạnh việc vừa thâu tóm CREA &amp; đang scale khu vực, vai trò này cực đúng thời điểm — thiên về dự án/chiến lược. Role OD thuần ở thị trường VN không nhiều.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 · INTERVIEW QUESTIONS -->
+<section>
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">04</span><h2>Câu hỏi <em>phỏng vấn</em> theo rủi ro</h2></div>
+    <p class="sec-sub">Mỗi bộ câu hỏi bám sát điểm yếu/rủi ro riêng của công ty. Dòng <b style="color:var(--gold)">VÌ SAO</b> giải thích thứ bạn thực sự đang dò tìm — đừng đọc phần đó ra khi phỏng vấn.</p>
+
+    <!-- HEINEKEN -->
+    <div class="qblock">
+      <div class="qhead"><span class="name">Heineken</span><span class="stamp">Ngành gió ngược</span></div>
+      <ol class="qs">
+        <li>
+          <div class="q">Sau khi tạm dừng nhà máy Quảng Nam và với áp lực từ Nghị định 100, chiến lược nhân sự của khối Commerce trong 12–18 tháng tới là <em>tăng trưởng, giữ nguyên, hay tinh gọn</em>? Vai trò này được kỳ vọng dẫn dắt phần nào?</div>
+          <div class="why"><b>VÌ SAO</b> — Xác định đây là role xây dựng hay role tái cấu trúc. Câu trả lời định hình toàn bộ tính chất công việc của bạn.</div>
+        </li>
+        <li>
+          <div class="q">Danh mục bia không cồn / ít cồn đang được đẩy mạnh ra sao, và điều đó thay đổi <em>năng lực và cơ cấu</em> đội ngũ thương mại thế nào?</div>
+          <div class="why"><b>VÌ SAO</b> — Đo hướng đi tương lai của chính mảng bạn phụ trách, và liệu công ty có lối thoát chiến lược khỏi gió ngược hay không.</div>
+        </li>
+        <li>
+          <div class="q">Team People tại Việt Nam có bao nhiêu <em>quyền tự chủ</em> so với mandate HR toàn cầu của Heineken?</div>
+          <div class="why"><b>VÌ SAO</b> — Ở tập đoàn lớn, "Head of" trên giấy có thể vẫn bị bó bởi chính sách vùng/toàn cầu. Đo không gian ra quyết định thực tế.</div>
+        </li>
+        <li>
+          <div class="q">Thành công của vị trí Head of này được đo bằng <em>chỉ số cụ thể</em> nào trong bối cảnh thị trường đi ngang?</div>
+          <div class="why"><b>VÌ SAO</b> — Kỳ vọng có thực tế không? Nếu KPI vẫn đặt theo tư duy thời tăng trưởng, đó là dấu hiệu lệch pha với thực tế ngành.</div>
+        </li>
+        <li>
+          <div class="q">Tỷ lệ nghỉ việc và tinh thần của đội Commerce hiện ra sao sau giai đoạn khó khăn vừa qua?</div>
+          <div class="why"><b>VÌ SAO</b> — Đọc sức khỏe nội bộ. Nếu họ né tránh, có thể team đang mệt mỏi và bạn sẽ nhận một "đám cháy" cần dập.</div>
+        </li>
+      </ol>
+    </div>
+
+    <!-- FRASERS -->
+    <div class="qblock">
+      <div class="qhead"><span class="name">Frasers Property</span><span class="stamp">Đòn bẩy · Ma trận</span></div>
+      <ol class="qs">
+        <li>
+          <div class="q">Với việc tập đoàn đang tái cân bằng danh mục và đòn bẩy ở mức cao, <em>ngân sách L&amp;D</em> và kế hoạch headcount tại Việt Nam bị ảnh hưởng ra sao?</div>
+          <div class="why"><b>VÌ SAO</b> — Một nửa vai trò của bạn là Talent Development. Nếu ngân sách đào tạo bị siết theo áp lực tài chính tập đoàn, phần "Learning" chỉ còn trên danh nghĩa.</div>
+        </li>
+        <li>
+          <div class="q">Vai trò lai HRBP + Talent Development được <em>bố trí nguồn lực</em> thế nào — một người kiêm cả hai, hay có team hỗ trợ riêng?</div>
+          <div class="why"><b>VÌ SAO</b> — Tránh nhận hai đầu việc full-time trong một chiếc ghế. Xác định khối lượng thực trước khi ký.</div>
+        </li>
+        <li>
+          <div class="q">Công ty đang làm gì để nâng chất lượng quản lý cấp trung và đảm bảo lộ trình thăng tiến <em>nhất quán, dựa trên hiệu suất</em>?</div>
+          <div class="why"><b>VÌ SAO</b> — Chạm khéo vào điểm review phản ánh (quản lý không đều, thăng tiến thiên vị) mà không đối đầu. Cách họ trả lời cho thấy vấn đề đã được thừa nhận &amp; xử lý hay chưa.</div>
+        </li>
+        <li>
+          <div class="q">Mảng công nghiệp đang scale nhanh còn thương mại/nhà ở chậm hơn — <em>trọng tâm HRBP</em> của vai trò này đặt ở khối nào?</div>
+          <div class="why"><b>VÌ SAO</b> — Xác định portfolio thực tế. Hỗ trợ mảng đang tăng trưởng (công nghiệp) khác hẳn hỗ trợ mảng đi ngang.</div>
+        </li>
+        <li>
+          <div class="q">Team Việt Nam cân bằng giữa <em>tự chủ địa phương</em> và alignment "ONE FRASERS" của tập đoàn ra sao?</div>
+          <div class="why"><b>VÌ SAO</b> — Đo độ ma trận. Cấu trúc báo cáo chéo phức tạp là nguồn gốc phổ biến của bức bối trong công ty đa quốc gia.</div>
+        </li>
+      </ol>
+    </div>
+
+    <!-- ONPOINT -->
+    <div class="qblock">
+      <div class="qhead"><span class="name">OnPoint</span><span class="stamp">Scaleup · Hậu M&amp;A</span></div>
+      <ol class="qs">
+        <li>
+          <div class="q">Sau thương vụ CREA, những thách thức lớn nhất về <em>thiết kế tổ chức và tích hợp</em> mà vai trò OD này sẽ sở hữu là gì — đặc biệt là khác biệt văn hóa &amp; vận hành Việt Nam–Thái Lan?</div>
+          <div class="why"><b>VÌ SAO</b> — Đây là công việc thực của role. Câu trả lời cụ thể cho thấy họ đã có kế hoạch tích hợp; câu trả lời mơ hồ cho thấy bạn sẽ phải tự dò đường trong hỗn loạn.</div>
+        </li>
+        <li>
+          <div class="q">Lộ trình <em>vốn / tăng trưởng</em> hiện tại định hình roadmap chuyển đổi trong 1–2 năm tới thế nào?</div>
+          <div class="why"><b>VÌ SAO</b> — Cách hỏi lịch sự để dò runway &amp; độ ổn định của scaleup. Transformation phụ thuộc chặt vào việc còn bao nhiêu "nhiên liệu".</div>
+        </li>
+        <li>
+          <div class="q">Vai trò OD này <em>báo cáo cho ai</em>, và công việc transformation nhận được bảo trợ (sponsorship) từ cấp điều hành đến đâu?</div>
+          <div class="why"><b>VÌ SAO</b> — OD không có sponsorship cấp C-level thì gần như bất lực. Nếu báo cáo quá thấp trong sơ đồ, quyền lực thực để "transform" rất hạn chế.</div>
+        </li>
+        <li>
+          <div class="q">Bức tranh <em>giữ chân nhân sự</em> trong giai đoạn scale nóng ra sao, và OD đóng vai trò gì trong việc ổn định?</div>
+          <div class="why"><b>VÌ SAO</b> — Turnover cao là rủi ro kinh điển của scaleup. Đo xem bạn đang bước vào tổ chức ổn định hay đang chảy máu nhân sự.</div>
+        </li>
+        <li>
+          <div class="q">Thành công của OD/Transformation được đo bằng <em>chỉ số cụ thể</em> nào?</div>
+          <div class="why"><b>VÌ SAO</b> — OD dễ bị coi là công việc "mềm", khó chứng minh giá trị. Nếu họ có metric rõ ràng, vai trò được tôn trọng &amp; bảo vệ tốt hơn khi cắt giảm.</div>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 05 · RED FLAGS -->
+<section>
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">05</span><h2>Dấu hiệu <em>cần cảnh giác</em></h2></div>
+    <p class="sec-sub">Áp dụng cho cả ba buổi phỏng vấn — những tín hiệu đáng dừng lại suy nghĩ.</p>
+    <div class="flags">
+      <h4>Quan sát trong &amp; sau phỏng vấn</h4>
+      <ul>
+        <li>Né tránh câu hỏi về tỷ lệ nghỉ việc hoặc lý do vị trí bị bỏ trống.</li>
+        <li>Mô tả vai trò thay đổi liên tục giữa các vòng — dấu hiệu tổ chức chưa rõ mình cần gì.</li>
+        <li>KPI đặt theo tư duy tăng trưởng cho một mảng/ngành đang đi ngang.</li>
+        <li>"Head of" hoặc "Senior" trên giấy nhưng báo cáo cho vị trí quá thấp, không có team.</li>
+        <li>Với OnPoint: mơ hồ về runway vốn hoặc kế hoạch tích hợp CREA.</li>
+        <li>Với Frasers: né câu hỏi về chất lượng quản lý &amp; lộ trình thăng tiến.</li>
+        <li>Với Heineken: không có câu chuyện chiến lược thoát khỏi gió ngược của ngành.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <blockquote>"Chọn tin nào không phải là chọn công ty tốt nhất — mà là chọn đúng giai đoạn doanh nghiệp cho giai đoạn sự nghiệp của bạn."</blockquote>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="mark">✦</div>
+    <p>Hồ sơ đối chiếu · Heineken · Frasers · OnPoint</p>
+    <p class="disc">Số liệu tài chính của Heineken Việt Nam là ước tính dựa trên cổ tức công bố qua Satra; con số lương thị trường (nếu thảo luận) mang tính tham khảo, không phải mức chính thức của công ty. Đây là phân tích để tham khảo, không phải lời khuyên nghề nghiệp.</p>
+  </div>
+</footer>
+
+</body>
+</html>
